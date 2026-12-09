@@ -13,6 +13,7 @@ Coach-Frame: Todd V (Kalibrierung, Text-/Date-Mechanik) + Rollo Tomassi / *The R
 | `03-todd-v-lines.md` | Todd's Lines: Open → Premise → Evaluation → Narrative → Close |
 | `04-todd-v-relationship-mastery.md` | Relationship Mastery: Prinzipien, Screening, MLTR, Drama/Jealousy |
 | `05-session-protokoll.md` | Laufendes Protokoll: deine Cases, Muster, Fortschritt |
+| `07-leitlinie-geld-und-forderungen.md` | Geldbitten: erst schützen (gratis Alternative, nur gegen Rechnung, Obergrenze), dann helfen |
 
 ## Noch zu holen (Links, die du geschickt hast)
 - [ ] Reddit: *Corey Wayne vs Todd V on Texting* — Vergleich der zwei Text-Philosophien
@@ -26,3 +27,4 @@ Coach-Frame: Todd V (Kalibrierung, Text-/Date-Mechanik) + Rollo Tomassi / *The R
 3. **Frame zuerst lesen, dann setzen.** — ihr Signal verstehen ≠ ihr Frame folgen.
 4. **Nie zu früh closen.** — Attraction holt die Nummer, Comfort holt das Date.
 5. **Abundance.** — du gewinnst, weil du nicht brauchst.
+6. **Bei Geld: erst schützen, dann helfen.** — gratis Alternative zuerst, nur gegen Rechnung, Obergrenze. Siehe `07-leitlinie-geld-und-forderungen.md`.
